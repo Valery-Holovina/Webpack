@@ -1,0 +1,12 @@
+.container {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ef1919;
+    border-radius: 5px;
+    background-color: #542ba7;
+ 
+    h1 {
+        text-align: center;
+    }
+}
